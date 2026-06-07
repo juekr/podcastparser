@@ -1,0 +1,10 @@
+<rss xmlns:podcast="https://podcastindex.org/namespace/1.0">
+    <channel>
+    <title>Podcast</title>
+    <podcast:guid>917393e3-1b1e-5cef-ace4-edaa54e1f810</podcast:guid>
+    <item>
+        <title>Episode</title>
+        <enclosure url="http://example.org/example.mp3"/>
+    </item>
+    </channel>
+</rss>

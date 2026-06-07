@@ -432,6 +432,7 @@ class Namespace():
         
         # Podcast Index podcast namespace
         # https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md
+        'https://podcastindex.org/namespace/1.0': 'podcast',
         'https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md': 'podcast',
         'https://github.com/podcastindex-org/podcast-namespace/blob/main/docs/1.0.md': 'podcast',
     }
@@ -743,6 +744,7 @@ MAPPING = {
     'rss/channel/link': PodcastAttrRelativeLink('link'),
     'rss/channel/description': PodcastAttr('description', squash_whitespace_not_nl),
     'rss/channel/itunes:summary': PodcastAttr('description', squash_whitespace_not_nl, overwrite=False),
+    'rss/channel/podcast:guid': PodcastAttr('podcast_guid', squash_whitespace),
     'rss/channel/podcast:funding': PodcastAttrFromUrl('funding_url'),
     'rss/channel/podcast:locked': PodcastAttrExplicit('import_prohibited'),
     'rss/channel/image/url': PodcastAttrRelativeLink('cover_url'),
